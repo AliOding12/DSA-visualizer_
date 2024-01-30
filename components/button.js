@@ -5,3 +5,4 @@ export function createButton(label, onClick) {
   btn.onclick = onClick;
   return btn;
 }
+// Add button component in button.js
