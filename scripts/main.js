@@ -8,3 +8,4 @@ document.addEventListener('DOMContentLoaded', () => {
   new StackVisualizer(document.getElementById('stack-container'));
   new QueueVisualizer(document.getElementById('queue-container'));
 });
+// Add main application logic in main.js
