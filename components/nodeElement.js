@@ -4,3 +4,4 @@ export function createNodeElement(value) {
   node.textContent = value;
   return node;
 }
+// Add node element for visualization in nodeElement.js
