@@ -3,3 +3,4 @@ export function clearElement(element) {
     element.removeChild(element.firstChild);
   }
 }
+// Add utility functions in utils.js
