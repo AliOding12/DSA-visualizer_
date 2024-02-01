@@ -9,3 +9,4 @@ document.addEventListener('DOMContentLoaded', () => {
   new QueueVisualizer(document.getElementById('queue-container'));
 });
 // Add main application logic in main.js
+// Integrate linked list visualizer in main.js
