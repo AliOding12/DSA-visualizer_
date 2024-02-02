@@ -25,3 +25,4 @@ export class QueueVisualizer {
     this.render();
   }
 }
+// Add queue visualizer in queueVisualizer.js
