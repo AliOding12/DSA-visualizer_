@@ -6,3 +6,4 @@ export function createButton(label, onClick) {
   return btn;
 }
 // Add button component in button.js
+// Add queue control buttons
