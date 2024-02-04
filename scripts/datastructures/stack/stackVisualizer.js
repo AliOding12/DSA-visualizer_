@@ -25,3 +25,4 @@ export class StackVisualizer {
     this.render();
   }
 }
+// Add stack visualizer in stackVisualizer.js
