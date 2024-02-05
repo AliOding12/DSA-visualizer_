@@ -11,3 +11,4 @@ document.addEventListener('DOMContentLoaded', () => {
 // Add main application logic in main.js
 // Integrate linked list visualizer in main.js
 // Integrate queue visualizer in main.js
+// Integrate stack visualizer in main.js
