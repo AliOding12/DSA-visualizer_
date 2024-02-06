@@ -6,3 +6,4 @@ export function createNodeElement(value) {
 }
 // Add node element for visualization in nodeElement.js
 // Enhance node element rendering
+// Add animation support to node elements
