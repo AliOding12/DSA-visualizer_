@@ -26,3 +26,4 @@ export class QueueVisualizer {
   }
 }
 // Add queue visualizer in queueVisualizer.js
+// Add enqueue animation to queue
