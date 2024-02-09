@@ -26,3 +26,4 @@ export class StackVisualizer {
   }
 }
 // Add stack visualizer in stackVisualizer.js
+// Add push animation to stack
