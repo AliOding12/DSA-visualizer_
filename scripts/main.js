@@ -12,3 +12,4 @@ document.addEventListener('DOMContentLoaded', () => {
 // Integrate linked list visualizer in main.js
 // Integrate queue visualizer in main.js
 // Integrate stack visualizer in main.js
+// Add data structure switching logic
