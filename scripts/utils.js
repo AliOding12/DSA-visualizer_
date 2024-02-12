@@ -6,3 +6,4 @@ export function clearElement(element) {
 // Add utility functions in utils.js
 // Add animation utilities in utils.js
 // Add data structure validation utilities
+// Add error handling utilities
