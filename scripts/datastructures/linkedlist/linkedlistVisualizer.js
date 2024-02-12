@@ -27,3 +27,4 @@ export class LinkedListVisualizer {
 }
 // Add linked list visualizer in linkedlistVisualizer.js
 // Add insertion animation to linked list
+// Add deletion animation to linked list
