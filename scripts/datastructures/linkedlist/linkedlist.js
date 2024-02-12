@@ -45,3 +45,4 @@ export class LinkedList {
   }
 }
 // Add linked list implementation in linkedlist.js
+// Add deletion logic to linkedlist.js
