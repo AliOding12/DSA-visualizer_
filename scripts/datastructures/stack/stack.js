@@ -24,3 +24,4 @@ export class Stack {
   }
 }
 // Add stack implementation in stack.js
+// Add pop logic to stack.js
