@@ -58,3 +58,4 @@ DSA-Project/
 <!-- Add a screenshot of the running application below -->
 ![DSA Visualizer Screenshot](F:/Coding_Projects/DSA-Project/assets/mainscreen.png)
 <!-- Initial commit: Set up project with README and .gitignore -->
+<!-- Update README with setup instructions -->
