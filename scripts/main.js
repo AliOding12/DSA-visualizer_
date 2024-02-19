@@ -14,3 +14,4 @@ document.addEventListener('DOMContentLoaded', () => {
 // Integrate stack visualizer in main.js
 // Add data structure switching logic
 // Optimize visualization rendering
+// Add unit tests for main.js
