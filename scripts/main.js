@@ -1,0 +1,10 @@
+import { LinkedListVisualizer } from './datastructures/linkedlist/linkedlistVisualizer.js';
+import { StackVisualizer } from './datastructures/stack/stackVisualizer.js';
+import { QueueVisualizer } from './datastructures/queue/queueVisualizer.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+  // Example: Initialize all visualizers
+  new LinkedListVisualizer(document.getElementById('linkedlist-container'));
+  new StackVisualizer(document.getElementById('stack-container'));
+  new QueueVisualizer(document.getElementById('queue-container'));
+});

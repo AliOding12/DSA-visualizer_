@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/shared.css">
+    <link rel="stylesheet" href="styles/linkedlist.css">
+    <link rel="stylesheet" href="styles/stack.css">
+    <link rel="stylesheet" href="styles/queue.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Data Structures Visualizer</h1>
+        <section>
+            <h2>Linked List</h2>
+            <div id="linkedlist-container"></div>
+            <input type="text" id="ll-input" placeholder="Value">
+            <button class="dsa-btn" onclick="window.llInsert()">Insert</button>
+            <button class="dsa-btn" onclick="window.llRemove()">Remove</button>
+        </section>
+        <section>
+            <h2>Stack</h2>
+            <div id="stack-container"></div>
+            <input type="text" id="stack-input" placeholder="Value">
+            <button class="dsa-btn" onclick="window.stackPush()">Push</button>
+            <button class="dsa-btn" onclick="window.stackPop()">Pop</button>
+        </section>
+        <section>
+            <h2>Queue</h2>
+            <div id="queue-container"></div>
+            <input type="text" id="queue-input" placeholder="Value">
+            <button class="dsa-btn" onclick="window.queueEnqueue()">Enqueue</button>
+            <button class="dsa-btn" onclick="window.queueDequeue()">Dequeue</button>
+        </section>
+    </div>
+    <script type="module">
+        import { LinkedListVisualizer } from './scripts/datastructures/linkedlist/linkedlistVisualizer.js';
+        import { StackVisualizer } from './scripts/datastructures/stack/stackVisualizer.js';
+        import { QueueVisualizer } from './scripts/datastructures/queue/queueVisualizer.js';
+
+        const llVis = new LinkedListVisualizer(document.getElementById('linkedlist-container'));
+        const stackVis = new StackVisualizer(document.getElementById('stack-container'));
+        const queueVis = new QueueVisualizer(document.getElementById('queue-container'));
+
+        window.llInsert = function() {
+            const val = document.getElementById('ll-input').value;
+            if (val) llVis.insert(val);
+        };
+        window.llRemove = function() {
+            const val = document.getElementById('ll-input').value;
+            if (val) llVis.remove(val);
+        };
+        window.stackPush = function() {
+            const val = document.getElementById('stack-input').value;
+            if (val) stackVis.push(val);
+        };
+        window.stackPop = function() {
+            stackVis.pop();
+        };
+        window.queueEnqueue = function() {
+            const val = document.getElementById('queue-input').value;
+            if (val) queueVis.enqueue(val);
+        };
+        window.queueDequeue = function() {
+            queueVis.dequeue();
+        };
+    </script>
+</body>
+</html>

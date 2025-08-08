@@ -1,0 +1,8 @@
+.node-element {
+  display: block;
+  padding: 10px 20px;
+  margin: 5px auto;
+  background: #f8bbd0;
+  border-radius: 4px;
+  border: 1px solid #c2185b;
+}

@@ -1,0 +1,12 @@
+.dsa-btn {
+  padding: 8px 16px;
+  margin: 8px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.dsa-btn:hover {
+  background: #1565c0;
+}
